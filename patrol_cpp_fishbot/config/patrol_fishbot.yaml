@@ -1,0 +1,25 @@
+/patrol_fishbot:
+  ros__parameters:
+    init_pose:
+    - 0.0
+    - 0.0
+    - 0.0
+    qos_overrides:
+      /clock:
+        subscription:
+          depth: 1
+          durability: volatile
+          history: keep_last
+          reliability: best_effort
+      /parameter_events:
+        publisher:
+          depth: 1000
+          durability: volatile
+          history: keep_last
+          reliability: reliable
+    target_points: [1.0, -1.0, 1.57, 
+                    2.0, 0.0, 0.0,
+                    3.0, -3.0,-1.57]
+    
+    use_sim_time: true
+    patrol_times: 2

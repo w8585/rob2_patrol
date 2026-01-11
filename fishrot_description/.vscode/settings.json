@@ -1,0 +1,20 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/opt/ros/foxy/lib/python3.8/site-packages",
+        "/home/rh/桌面/carla/CARLA_0.9.13/PythonAPI/carla/dist/carla-0.9.13-py3.7-linux-x86_64.egg",
+        "/home/rh/桌面/carla/CARLA_0.9.13/PythonAPI/carla",
+        "/home/rh/foxy_ws/install/tf_transformations/lib/python3.8/site-packages",
+        "/home/rh/桌面/carla/CARLA_0.9.13/PythonAPI/carla/dist/carla-0.9.13-py3.7-linux-x86_64.egg",
+        "/home/rh/桌面/carla/CARLA_0.9.13/PythonAPI/carla",
+        "/home/rh/foxy_ws/install/tf_transformations/lib/python3.8/site-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/opt/ros/foxy/lib/python3.8/site-packages",
+        "/home/rh/桌面/carla/CARLA_0.9.13/PythonAPI/carla/dist/carla-0.9.13-py3.7-linux-x86_64.egg",
+        "/home/rh/桌面/carla/CARLA_0.9.13/PythonAPI/carla",
+        "/home/rh/foxy_ws/install/tf_transformations/lib/python3.8/site-packages",
+        "/home/rh/桌面/carla/CARLA_0.9.13/PythonAPI/carla/dist/carla-0.9.13-py3.7-linux-x86_64.egg",
+        "/home/rh/桌面/carla/CARLA_0.9.13/PythonAPI/carla",
+        "/home/rh/foxy_ws/install/tf_transformations/lib/python3.8/site-packages"
+    ]
+}

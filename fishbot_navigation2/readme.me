@@ -1,0 +1,22 @@
+navigation2 使用参数进行控制
+cp /opt/ros/foxy/share/nav2_bringup/params/nav2_params.yaml
+ros2 topic pub /initialpose geometry_msgs/msg/PoseWithCovarianceStamped "{header: {frame_id: map}}" --once
+初始化坐标位置
+ros2 launch slam_tool_box online_async_launch.py use_sim_time:=true
+ros2 run nav2_map_server map_server_cli -f room 
+
+
+/navigate_to_pose [nav2_msgs/action/NavigateToPose]
+
+ros2 interface show nav2_msgs/action/NavigateToPose
+#goal definition
+geometry_msgs/PoseStamped pose
+string behavior_tree
+---
+#result definition
+std_msgs/Empty result
+---
+geometry_msgs/PoseStamped current_pose
+builtin_interfaces/Duration navigation_time
+int16 number_of_recoveries
+float32 distance_remaining

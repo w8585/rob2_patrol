@@ -1,0 +1,7 @@
+image: room.pgm
+mode: trinary # 0=free, 1=occupied, 2=unknown
+resolution: 0.05 # 分辨率
+origin: [-6.7, -4.01, 0] # m 坐标原点
+negate: 0 # 是否取反
+occupied_thresh: 0.65 # 颜色阈值 大于为占用 传感器存在误差 无法确定
+free_thresh: 0.25 # 颜色阈值 小于为空闲
